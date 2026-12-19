@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["AmirWireguardModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.amirwireguard.AmirWireguardModule"]
+  }
+}
